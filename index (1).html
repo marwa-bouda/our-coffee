@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Café Marwa — El Jadida</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#" class="nav__logo">MARWA</a>
+    <nav class="nav__menu">
+      <a href="#about">À Propos</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Galerie</a>
+      <a href="#testimonials">Avis</a>
+      <a href="#reservation">Contact</a>
+    </nav>
+    <a href="#reservation" class="nav__btn">Réserver</a>
+    <button class="nav__burger" id="burger" aria-label="menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about"        onclick="closeMobile()">À Propos</a>
+    <a href="#menu"         onclick="closeMobile()">Menu</a>
+    <a href="#gallery"      onclick="closeMobile()">Galerie</a>
+    <a href="#testimonials" onclick="closeMobile()">Avis</a>
+    <a href="#reservation"  onclick="closeMobile()">Réserver</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__media">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1800&auto=format&fit=crop&q=85" alt="Café Marwa"/>
+    </div>
+    <div class="hero__veil"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">El Jadida &nbsp;·&nbsp; Depuis 2010</p>
+      <h1 class="hero__title">
+        <span>L'excellence</span>
+        <em>du café</em>
+        <span>marocain</span>
+      </h1>
+      <p class="hero__desc">Un espace de raffinement où chaque détail est pensé pour votre plaisir.</p>
+      <div class="hero__cta">
+        <a href="#menu" class="btn btn--outline-white">Découvrir le menu</a>
+        <a href="#reservation" class="btn btn--white">Réserver une table</a>
+      </div>
+    </div>
+    <div class="hero__bottom">
+      <span>Défiler</span>
+      <div class="hero__line"></div>
+    </div>
+  </section>
+
+  <!-- NUMBERS -->
+  <section class="numbers">
+    <div class="numbers__item"><strong>14</strong><span>Années d'expérience</span></div>
+    <div class="numbers__divider"></div>
+    <div class="numbers__item"><strong>12+</strong><span>Variétés de café</span></div>
+    <div class="numbers__divider"></div>
+    <div class="numbers__item"><strong>500+</strong><span>Clients fidèles</span></div>
+    <div class="numbers__divider"></div>
+    <div class="numbers__item"><strong>100%</strong><span>Ingrédients locaux</span></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about__visual">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&auto=format&fit=crop" alt="barista"/>
+      <div class="about__tag">— Notre philosophie</div>
+    </div>
+    <div class="about__copy">
+      <span class="section-label">À Propos</span>
+      <h2>Un café pensé autour de <em>l'excellence</em></h2>
+      <p>Fondé en 2010 par la famille Benali au cœur d'El Jadida, Café Marwa est né d'une conviction profonde : la qualité ne se négocie pas. Chaque grain de café est sélectionné avec rigueur, torréfié localement et préparé selon des techniques maîtrisées.</p>
+      <p>Notre espace a été conçu pour offrir un cadre serein, élégant et propice à la rencontre.</p>
+      <a href="#reservation" class="btn btn--dark">Nous rejoindre</a>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu-section" id="menu">
+    <div class="section-header">
+      <span class="section-label">Notre Carte</span>
+      <h2>Menu <em>Sélection</em></h2>
+      <p>Des saveurs authentiques, des produits frais, une préparation soignée.</p>
+    </div>
+    <div class="menu-tabs">
+      <button class="tab active" data-tab="boissons">Boissons chaudes</button>
+      <button class="tab" data-tab="froides">Boissons froides</button>
+      <button class="tab" data-tab="patisseries">Pâtisseries</button>
+    </div>
+
+    <div class="menu-grid active" id="boissons">
+      <div class="menu-item">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500&auto=format&fit=crop" alt="espresso"/></div>
+        <div class="menu-item__info">
+          <div class="menu-item__top"><h3>Espresso Signature</h3><span class="tag tag--black">Signature</span></div>
+          <p>Notre blend maison torréfié au Maroc. Intense, rond, persistant.</p>
+          <div class="menu-item__price">18 MAD</div>
+        </div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1534778101976-62847782c213?w=500&auto=format&fit=crop" alt="latte"/></div>
+        <div class="menu-item__info">
+          <div class="menu-item__top"><h3>Latte Marwa</h3><span class="tag tag--outline">Populaire</span></div>
+          <p>Espresso doux, lait vapeur onctueux, légère note de cannelle.</p>
+          <div class="menu-item__price">28 MAD</div>
+        </div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&auto=format&fit=crop" alt="cappuccino"/></div>
+        <div class="menu-item__info">
+          <div class="menu-item__top"><h3>Cappuccino Classique</h3></div>
+          <p>Équilibre parfait entre espresso corsé et mousse de lait aérienne.</p>
+          <div class="menu-item__price">25 MAD</div>
+        </div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500&auto=format&fit=crop" alt="menthe"/></div>
+        <div class="menu-item__info">
+          <div class="menu-item__top"><h3>Café à la Menthe</h3><span class="tag tag--black">Maison</span></div>
+          <p>Café noir infusé à la menthe fraîche, une tradition revisitée.</p>
+          <div class="menu-item__price">20 MAD</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-grid" id="froides">
+      <div class="menu-item">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&auto=format&fit=crop" alt="iced latte"/></div>
+        <div class="menu-item__info">
+          <div class="menu-item__top"><h3>Iced Latte</h3><span class="tag tag--outline">Populaire</span></div>
+          <p>Espresso refroidi sur glaçons, lait entier, sirop de vanille.</p>
+          <div class="menu-item__price">32 MAD</div>
+        </div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=500&auto=format&fit=crop" alt="smoothie"/></div>
+        <div class="menu-item__info">
+          <div class="menu-item__top"><h3>Smoothie Fraise</h3></div>
+          <p>Fraises fraîches du Souss, yaourt nature, miel d'acacia.</p>
+          <div class="menu-item__price">35 MAD</div>
+        </div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=500&auto=format&fit=crop" alt="jus"/></div>
+        <div class="menu-item__info">
+          <div class="menu-item__top"><h3>Jus d'Orange Pressé</h3><span class="tag tag--black">Frais</span></div>
+          <p>Oranges de saison pressées à la commande, sans sucre ajouté.</p>
+          <div class="menu-item__price">22 MAD</div>
+        </div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500&auto=format&fit=crop" alt="limonade"/></div>
+        <div class="menu-item__info">
+          <div class="menu-item__top"><h3>Limonade à la Menthe</h3></div>
+          <p>Citrons frais, menthe du jardin, eau gazeuse et sirop naturel.</p>
+          <div class="menu-item__price">28 MAD</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-grid" id="patisseries">
+      <div class="menu-item">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=500&auto=format&fit=crop" alt="croissant"/></div>
+        <div class="menu-item__info">
+          <div class="menu-item__top"><h3>Croissant au Beurre</h3></div>
+          <p>Pâte feuilletée pur beurre, croustillant, cuit chaque matin.</p>
+          <div class="menu-item__price">15 MAD</div>
+        </div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&auto=format&fit=crop" alt="fondant"/></div>
+        <div class="menu-item__info">
+          <div class="menu-item__top"><h3>Fondant Chocolat</h3><span class="tag tag--outline">Favori</span></div>
+          <p>Chocolat noir 70%, cœur coulant, servi tiède avec crème anglaise.</p>
+          <div class="menu-item__price">38 MAD</div>
+        </div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=500&auto=format&fit=crop" alt="millefeuille"/></div>
+        <div class="menu-item__info">
+          <div class="menu-item__top"><h3>Mille-Feuille Vanille</h3></div>
+          <p>Feuilletage caramélisé, crème pâtissière à la vanille de Madagascar.</p>
+          <div class="menu-item__price">40 MAD</div>
+        </div>
+      </div>
+      <div class="menu-item">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1621236378699-8597faf6a176?w=500&auto=format&fit=crop" alt="tarte"/></div>
+        <div class="menu-item__info">
+          <div class="menu-item__top"><h3>Tarte aux Figues</h3><span class="tag tag--black">Saison</span></div>
+          <p>Figues du Maroc sur pâte sablée, crème d'amandes et miel.</p>
+          <div class="menu-item__price">42 MAD</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery-section" id="gallery">
+    <div class="section-header section-header--light">
+      <span class="section-label section-label--light">Notre Espace</span>
+      <h2>Une atmosphère <em>unique</em></h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="g-item g-item--1">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900&auto=format&fit=crop" alt="salle"/>
+        <div class="g-overlay"><span>La Salle</span></div>
+      </div>
+      <div class="g-item g-item--2">
+        <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=600&auto=format&fit=crop" alt="espresso"/>
+        <div class="g-overlay"><span>L'Espresso</span></div>
+      </div>
+      <div class="g-item g-item--3">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600&auto=format&fit=crop" alt="barista"/>
+        <div class="g-overlay"><span>Le Barista</span></div>
+      </div>
+      <div class="g-item g-item--4">
+        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=900&auto=format&fit=crop" alt="terrasse"/>
+        <div class="g-overlay"><span>La Terrasse</span></div>
+      </div>
+      <div class="g-item g-item--5">
+        <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=600&auto=format&fit=crop" alt="detail"/>
+        <div class="g-overlay"><span>Les Détails</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-header">
+      <span class="section-label">Témoignages</span>
+      <h2>Ce que disent <em>nos clients</em></h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Un cadre exceptionnel, un service impeccable. Le Latte Marwa est tout simplement parfait. Je reviens chaque semaine sans exception."</p>
+        <div class="testi-author">
+          <div class="testi-av">SB</div>
+          <div><strong>Salma Bensouda</strong><span>Cliente fidèle depuis 2018</span></div>
+        </div>
+      </div>
+      <div class="testi-card testi-card--dark">
+        <div class="testi-stars">★★★★★</div>
+        <p>"La meilleure adresse café d'El Jadida, sans conteste. L'ambiance, la qualité et l'accueil chaleureux font toute la différence."</p>
+        <div class="testi-author">
+          <div class="testi-av">YA</div>
+          <div><strong>Youssef Ait Brahim</strong><span>Entrepreneur, El Jadida</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"J'organise mes réunions professionnelles ici depuis trois ans. L'atmosphère feutrée et la qualité du café sont idéales pour les affaires."</p>
+        <div class="testi-author">
+          <div class="testi-av">NE</div>
+          <div><strong>Nadia El Fassi</strong><span>Avocate, Casablanca</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVATION -->
+  <section class="reservation" id="reservation">
+    <div class="reservation__left">
+      <span class="section-label section-label--light">Nous contacter</span>
+      <h2>Réservez votre <em>table</em></h2>
+      <p>Pour toute réservation ou événement privé, complétez le formulaire ou contactez-nous directement.</p>
+      <div class="res-info">
+        <div class="res-row"><span>📍</span><div><strong>Adresse</strong><p>12, Bd Mohammed V, El Jadida</p></div></div>
+        <div class="res-row"><span>🕐</span><div><strong>Horaires</strong><p>Lun–Ven 7h–22h &nbsp;·&nbsp; Sam–Dim 8h–23h</p></div></div>
+        <div class="res-row"><span>📞</span><div><strong>Téléphone</strong><p>+212 523 34 56 78</p></div></div>
+      </div>
+    </div>
+    <div class="reservation__form">
+      <div class="form-row-2">
+        <div class="field"><label>Prénom</label><input type="text" placeholder="Votre prénom"/></div>
+        <div class="field"><label>Nom</label><input type="text" placeholder="Votre nom"/></div>
+      </div>
+      <div class="field"><label>Adresse e-mail</label><input type="email" placeholder="email@exemple.ma"/></div>
+      <div class="field"><label>Téléphone</label><input type="tel" placeholder="+212 6XX XX XX XX"/></div>
+      <div class="form-row-2">
+        <div class="field"><label>Date souhaitée</label><input type="date"/></div>
+        <div class="field">
+          <label>Nombre de personnes</label>
+          <select>
+            <option value="">Sélectionner</option>
+            <option>1 personne</option>
+            <option>2 personnes</option>
+            <option>3 – 4 personnes</option>
+            <option>5 – 8 personnes</option>
+            <option>Événement privé</option>
+          </select>
+        </div>
+      </div>
+      <div class="field"><label>Message (optionnel)</label><textarea placeholder="Demandes particulières, allergies, occasion spéciale…" rows="3"></textarea></div>
+      <button class="btn btn--white btn--full" id="submitBtn" onclick="submitForm()">Confirmer la réservation &rarr;</button>
+      <p class="form-note">Confirmation par e-mail sous 24h.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">MARWA</span>
+        <p>L'art du café, au cœur d'El Jadida.</p>
+      </div>
+      <div class="footer__nav">
+        <a href="#about">À Propos</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Galerie</a>
+        <a href="#testimonials">Témoignages</a>
+        <a href="#reservation">Réservation</a>
+      </div>
+      <div class="footer__social">
+        <a href="#" class="soc">IG</a>
+        <a href="#" class="soc">FB</a>
+        <a href="#" class="soc">TA</a>
+      </div>
+    </div>
+    <div class="footer__copy"><p>© 2024 Café Marwa · El Jadida, Maroc · Tous droits réservés</p></div>
+  </footer>
+
+  <script>
+    /* cursor */
+    const cur = document.getElementById('cursor');
+    document.addEventListener('mousemove', e => { cur.style.left=e.clientX+'px'; cur.style.top=e.clientY+'px'; });
+    document.querySelectorAll('a,button,input,select,textarea').forEach(el => {
+      el.addEventListener('mouseenter', () => cur.classList.add('cursor--hover'));
+      el.addEventListener('mouseleave', () => cur.classList.remove('cursor--hover'));
+    });
+
+    /* nav */
+    window.addEventListener('scroll', () => {
+      document.getElementById('nav').classList.toggle('nav--scrolled', scrollY > 60);
+    });
+
+    /* burger */
+    document.getElementById('burger').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('open');
+      document.getElementById('burger').classList.toggle('open');
+    });
+    function closeMobile() {
+      document.getElementById('mobileMenu').classList.remove('open');
+      document.getElementById('burger').classList.remove('open');
+    }
+
+    /* tabs */
+    document.querySelectorAll('.tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.menu-grid').forEach(g => g.classList.remove('active'));
+        tab.classList.add('active');
+        document.getElementById(tab.dataset.tab).classList.add('active');
+      });
+    });
+
+    /* scroll reveal */
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.menu-item,.testi-card,.g-item,.numbers__item,.about__copy,.about__visual').forEach(el => {
+      el.classList.add('fade-in'); obs.observe(el);
+    });
+
+    /* form */
+    function submitForm() {
+      const btn = document.getElementById('submitBtn');
+      btn.textContent = '✓ Réservation envoyée !';
+      btn.disabled = true;
+    }
+  </script>
+</body>
+</html>
